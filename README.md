@@ -286,7 +286,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/spotify-user-churn-prediction-ml.git
+git clone https://github.com/simratkaur210555/spotify-user-churn-prediction-ml.git
 ```
 
 Replace `YOUR-USERNAME` with your GitHub username.
